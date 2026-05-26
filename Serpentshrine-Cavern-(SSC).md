@@ -3,7 +3,7 @@
 
 ## Leotheras the Blind
 
-- [Warlock Tank Guide](https://www.wowhead.com/tbc/spell=25895/greater-blessing-of-salvation)
+- [Warlock Tank Guide](https://github.com/thefmade/prepared/wiki/Warlock#leotheras-tank)
 
 ## Lady Vashj
 
