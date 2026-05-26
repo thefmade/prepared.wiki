@@ -2,7 +2,12 @@
 
 ## Overview
 
-- 166 Spellhit to reach Spell Hit Cap
+
+## Stats Priority
+
+1. 165 Spellhit to reach Spell Hit Cap
+2. around 25 percent Spell Crit to keep debuff up
+3. Spell Damage and Spell Haste
 
 ## Notes and Hints
 
