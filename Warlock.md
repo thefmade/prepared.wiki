@@ -15,7 +15,8 @@
 
 ## Leotheras Tank
 
-- Cancel [Blessing of Salvation](https://www.wowhead.com/tbc/spell=1038/blessing-of-salvation) and [Greater Blessing of Salvation](https://www.wowhead.com/- Cast and stack [Searing Pain](https://www.wowhead.com/tbc/spell=30459/searing-pain)
+- Cancel [Blessing of Salvation](https://www.wowhead.com/tbc/spell=1038/blessing-of-salvation) and [Greater Blessing of Salvation](https://www.wowhead.com/tbc/spell=25895/greater-blessing-of-salvation)
+- Cast and stack [Searing Pain](https://www.wowhead.com/tbc/spell=30459/searing-pain)
 - Start stacking shortly before Leotheras switches into the demon form
 tbc/spell=25895/greater-blessing-of-salvation)
 
